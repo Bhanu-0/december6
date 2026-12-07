@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nature</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f7f3;
+            color: #203329;
+        }
+
+        header {
+            background: #174c36;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #d9efdf, #a9d6b5);
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.4rem);
+            margin: 0 0 14px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 24px;
+            line-height: 1.7;
+        }
+
+        .button {
+            display: inline-block;
+            background: #174c36;
+            color: white;
+            border: 0;
+            border-radius: 7px;
+            padding: 12px 22px;
+            font-size: 16px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(220px, 1fr)
+            );
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 5px 18px rgba(23, 76, 54, .08);
+        }
+
+        .emoji {
+            font-size: 35px;
+        }
+
+        .card h3 {
+            margin: 12px 0 8px;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #5b6b61;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #174c36;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 55px;
+        }
+
+        @media(max-width: 520px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            header a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Explore Nature</h2>
+
+        <nav>
+            <a href="#places">Places</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <h1>Take a Break. Explore the Outdoors.</h1>
+
+        <p>
+            Discover beautiful places, enjoy fresh air,
+            and make time for a little adventure.
+            Your next outdoor experience starts here.
+        </p>
+
+        <a class="button" href="#places">
+            Explore Places
+        </a>
+
+    </section>
+
+    <main>
+
+        <section id="places">
+
+            <h2 class="section-title">
+                Ways to Enjoy Nature
+            </h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <div class="emoji">🏞️</div>
+                    <h3>Visit Parks</h3>
+                    <p>
+                        Spend a peaceful day surrounded by
+                        trees, trails, and open spaces.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="emoji">🥾</div>
+                    <h3>Go Hiking</h3>
+                    <p>
+                        Explore walking trails, enjoy the
+                        views, and challenge yourself.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="emoji">🚴</div>
+                    <h3>Ride a Bike</h3>
+                    <p>
+                        Find a scenic route and enjoy
+                        the outdoors at your own pace.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="about"
+            style="text-align:center; margin-top:48px;">
+
+            <h2>Start Your Next Adventure</h2>
+
+            <p style="line-height:1.7">
+                A little time outdoors can make
+                an ordinary day feel special.
+            </p>
+
+            <button class="button" onclick="showMessage()">
+                Say Hello
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Explore Nature. Enjoy the journey.</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "Thanks for visiting! Have a wonderful day outdoors.";
+        }
+    </script>
+
+</body>
+</html>
